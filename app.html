@@ -15,6 +15,7 @@
   <footer class="foot" data-foot></footer>
   <script src="site.js"></script>
   <script src="apps-data.js"></script>
+  <script src="notes-data.js"></script>
   <script>
     renderChrome("apps", "apps.html");
     const main = document.querySelector("[data-main]");
@@ -39,6 +40,10 @@
       const top = (app.topButtons || [])
         .map((b) => `<div class="actions"><a class="btn btn-accent btn-lg" href="${b.url}" target="_blank" rel="noopener">${ICON.open}${esc(b.label)}</a></div>`)
         .join("");
+      const latest = notesFor(app.id)[0];
+      const notes = latest
+        ? `<div class="actions"><button class="btn btn-accent btn-lg" type="button" data-app-notes>${ICON.notes}릴리즈 노트 ${esc(latest.version)}</button></div>`
+        : "";
       const repo = app.repo
         ? `<a class="btn btn-dark btn-lg" href="${app.repo}" target="_blank" rel="noopener">${ICON.github}GitHub</a>`
         : "";
@@ -56,7 +61,7 @@
             <h1>${esc(app.name)}</h1>
             <p class="tagline">${esc(app.tagline)}</p>
             ${app.description ? `<p class="desc">${rich(app.description)}</p>` : ""}
-            ${top}
+            ${top}${notes}
             <div class="actions">${primary}${repo}</div>
             <ul class="meta">${meta.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>
           </div>
@@ -89,6 +94,8 @@
           </div>` : ""}
           <div class="back-bottom"><a class="back" href="apps.html">${ICON.back}앱 목록</a></div>
         </div>`;
+
+      main.querySelector("[data-app-notes]")?.addEventListener("click", () => openNotes(app.id));
 
       const shots = main.querySelector(".shots");
       if (shots) {

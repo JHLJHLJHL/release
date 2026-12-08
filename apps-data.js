@@ -30,7 +30,6 @@ window.APPS = [
     size: "13.8 MB",
     url: "assets/ai-workbench/AI_Workbench(V1.1.0).html",
     downloadName: "AI_Workbench(V1.1.0).html",
-    topButtons: [{ label: "릴리즈노트 1.1.0", url: "release-notes.html" }],
     features: [
       ["탐구 주제 추천", "과목과 희망 학과로 교과 안 3개 · 교과 밖 2개 주제와 계획서 초안을 만듭니다."],
       ["세특 초안", "열매카드 응답 또는 자유양식 틀 엑셀(.xlsx)을 올리면 학생마다 초안을 쓰고 엑셀로 내려받습니다."],
@@ -134,7 +133,6 @@ window.APPS = [
     size: "9.8 MB",
     url: "assets/topic/Report_g(V1.1.0).html",
     downloadName: "Report_g(V1.1.0).html",
-    topButtons: [{ label: "릴리즈노트 1.1.0", url: "release-notes.html" }],
     features: [
       ["교과 탐구", "성취기준과 단원에 맞춘 탐구 주제 5개를 추천하고 학업 수준에 맞춰 난이도를 조절합니다."],
       ["창체 활동", "자율 · 자치, 동아리, 진로 활동 응답을 개별 또는 엑셀로 넣어 활동 주제 3개를 받습니다."],
@@ -158,7 +156,6 @@ window.APPS = [
     size: "9.8 MB",
     url: "assets/yeolmae/YMseteuk(V1.1.0).html",
     downloadName: "YMseteuk(V1.1.0).html",
-    topButtons: [{ label: "릴리즈노트 1.1.0", url: "release-notes.html" }],
     features: [
       ["자동 인식", "시트 · 머리글 · 카드 종류 · 열을 알아서 읽고 준비된 학생 수를 알려 줍니다."],
       ["자유양식 틀", "열매카드 대신 엑셀 틀에 설문 응답(최대 20개)을 옮겨 올려도 초안을 씁니다. 학생 이름과 연락처는 AI로 보내기 전에 가립니다."],
@@ -183,7 +180,6 @@ window.APPS = [
     size: "9.8 MB",
     url: "assets/review/Checkr(V1.1.0).html",
     downloadName: "Checkr(V1.1.0).html",
-    topButtons: [{ label: "릴리즈노트 1.1.0", url: "release-notes.html" }],
     features: [
       ["AI 없이 규정 점검", "바이트 한도, 기재 제한 표현, 개인정보 형식, 동일 기록을 네트워크 없이 확인합니다."],
       ["AI 점검", "오탈자 · 문맥 · 근거의 구체성 · 교과 적합성을 판정 수준별로 나눠 보여 줍니다."],
