@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Workbench 1.1.0 릴리즈노트 — JHL 앱배포 페이지</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icon/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icon/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .notes { max-width: 720px; }
+    .notes h1 { margin: 24px 0 12px; font-size: clamp(28px, 5vw, 40px); letter-spacing: -0.03em; line-height: 1.2; }
+    .notes h2 { margin: 48px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); font-size: 22px; letter-spacing: -0.02em; }
+    .notes ul { margin: 0; padding-left: 20px; }
+    .notes li { margin-top: 6px; }
+    .notes li ul { margin-bottom: 14px; color: var(--ink-2); }
+    .notes code { padding: 1px 5px; border-radius: 5px; background: var(--soft); font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <header class="nav" data-nav></header>
+  <main>
+    <div class="wrap back-row"><a class="back" href="apps.html" data-back>앱 목록</a></div>
+    <article class="wrap notes">
+      <h1>AI Workbench 1.1.0 릴리즈노트</h1>
+      <ul>
+        <li>날짜: 2026-12-08</li>
+        <li>대상: AI Workbench(통합앱), 탐구주제추천, 열매세특, 세특검토함</li>
+      </ul>
+
+      <h2>추가</h2>
+      <ul>
+        <li><strong>열매세특 자유양식 틀</strong>
+          <ul>
+            <li>열매카드 없이 설문 응답 엑셀로 초안 작성</li>
+            <li>「자유양식 틀 받기」로 틀 내려받기, 학년·반·번호·이름 + 설문 응답 최대 20개 입력</li>
+            <li>영역 선택: 교과 세특·자율활동·동아리·진로·행동특성 및 종합의견</li>
+            <li>머리글에 질문 문장 기재 시 AI가 질문을 참고해 응답 해석</li>
+            <li>학생 이름·연락처는 AI 전송 전 가림</li>
+            <li>틀과 다른 파일은 거부하고 고칠 곳 안내</li>
+          </ul>
+        </li>
+        <li><strong>앱 암호 잠금</strong>
+          <ul>
+            <li>파일 실행 시 암호 입력</li>
+            <li>「30일간 암호 저장」 선택 시 해당 브라우저에서 30일간 생략</li>
+            <li>앱 본문은 파일 안에 암호화 저장</li>
+          </ul>
+        </li>
+        <li><strong>독립 실행 파일 새 버전 알림</strong>
+          <ul>
+            <li>탐구주제추천·열매세특·세특검토함도 새 버전 알림 표시</li>
+            <li>「받기」 클릭 시 배포 페이지로 이동</li>
+          </ul>
+        </li>
+        <li><strong>세특검토함 학생 이름 가리기</strong>
+          <ul>
+            <li>본문 속 학생 이름을 AI 전송 직전 [학생]으로 치환, 결과는 원래 이름으로 복원</li>
+            <li>명단에 없는 이름·별명은 가리지 못함</li>
+          </ul>
+        </li>
+        <li><strong>개인정보 안내</strong>
+          <ul>
+            <li>설정 › AI 연결에 무료 키(Google AI Studio 무료 등급) 전송 내용의 AI 학습 이용 가능성 안내</li>
+            <li>세 앱의 AI 전송 안내를 한 문구로 통일(학생명·학반·교사명·학교명 미전송, 설문 응답·기록만 전송)</li>
+          </ul>
+        </li>
+        <li><strong>검색</strong>
+          <ul>
+            <li>오른쪽 위 검색을 「검색 Ctrl K」 단추로 변경(Mac은 ⌘ K)</li>
+            <li>첫 화면에도 같은 검색 배치</li>
+          </ul>
+        </li>
+        <li><strong>계획서 초안 후속 질문 추천</strong>
+          <ul>
+            <li>계획서 끝에 「6. 후속 질문 추천」 추가, 이어서 탐구할 질문 3가지 제안</li>
+          </ul>
+        </li>
+        <li><strong>화면 개선</strong>
+          <ul>
+            <li>파일 올리기 영역에 끌어오기·읽기 진행 애니메이션(모션 줄이기 설정 시 튕김 없음)</li>
+            <li>설정 안내(API key 발급, 구글설문 자동 생성)에 단계 막대 적용</li>
+            <li>헤더 단추 순서 정리: 검색은 아이콘 중 맨 왼쪽, 이용 안내는 맨 오른쪽</li>
+            <li>올리기 영역 안내 문구, 탐구주제추천 새 상담 화면 버튼 배치 정리</li>
+            <li>작업명 칸 Tab 자동 채움 후 커서가 그 칸에 머묾</li>
+            <li>주제·계획서 생성 중 진행 표시 통일</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h2>바뀜</h2>
+      <ul>
+        <li><strong>탐구주제추천 웹 검색 제거</strong>: 참고자료는 도서·논문만 표시, 화면·복사·DOCX의 웹 자료 표시 삭제</li>
+        <li><strong>DOCX 보고서 모양 통일</strong>: 탐구·창체·세특검토함 보고서를 간결형(맑은 고딕, 본문 11pt)으로 통일</li>
+        <li><strong>세특검토함 개별 점검</strong>: 서술 없는 지표의 AI 빈 응답은 해당 지표만 「근거 없음」 처리, 나머지 결과 유지(이전: 점검 전체 실패)</li>
+        <li><strong>연수용 연결 호출 순서</strong>: 연수용·키 내장 파일은 OpenAI → Claude → Gemini 순서로 호출, 개인 연결은 설정 순서 유지</li>
+        <li><strong>고정폭 글꼴 내장</strong>: 버전·키·숫자 칸 글꼴을 모든 컴퓨터에서 동일하게 표시</li>
+        <li><strong>복사 아이콘</strong>: 선 굵기 축소</li>
+      </ul>
+
+      <h2>고침</h2>
+      <ul>
+        <li>탐구주제추천
+          <ul>
+            <li>희망 학과 2개를 공백·「및」으로 연결한 입력도 차단</li>
+            <li>검색에서 일괄 기록 속 학생 이름으로 검색 가능</li>
+            <li>씨앗카드 응답 엑셀 열 이름의 「[형식 · 필수 응답]」 접두어 처리, 폼 생성 지침을 문항별로 분리</li>
+            <li>「이 주제로 초안」의 세부 질문 개수 오류로 인한 실패 감소</li>
+            <li>개요의 수식(미분식, <code>sin x</code>, <code>e^x</code> 등) 표시 오류 수정, 탐구개요 끝말 강제 지침 삭제</li>
+          </ul>
+        </li>
+        <li>AI 연결: 일일 한도 소진 모델의 반복 재호출 중단 및 안내</li>
+        <li>파일 올리기 영역 설명 글씨가 흐리게 보이던 문제 수정</li>
+      </ul>
+
+      <h2>받는 방법</h2>
+      <ul>
+        <li>배포 페이지에서 새 파일 다운로드</li>
+        <li>1.0.0 통합앱: 실행 시 새 버전 알림 표시</li>
+        <li>1.0.0 독립 실행 파일: 알림 기능 없음, 배포 페이지에서 직접 다운로드</li>
+      </ul>
+    </article>
+  </main>
+  <footer class="foot" data-foot></footer>
+  <script src="site.js"></script>
+  <script>
+    renderChrome("apps", "apps.html");
+    document.querySelector("[data-back]").insertAdjacentHTML("afterbegin", ICON.back);
+  </script>
+</body>
+</html>
