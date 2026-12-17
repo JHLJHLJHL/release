@@ -103,7 +103,9 @@ window.APPS = [
     version: "1.0.0",
     updated: "2026-12-08",
     size: "219.6 MB",
-    url: `${RELEASES}/snag-v1.0.0/SNAG-1.0.0-portable.exe`,
+    // 교체 파일을 올릴 때까지 내려받기 중단. 릴리스 snag-v1.0.0은 draft(비공개) 상태다.
+    url: "",
+    buttonLabel: "교체 준비 중",
     downloadName: "SNAG-1.0.0-portable.exe",
     notice: {
       title: "실행 시 \"Windows에서 PC를 보호했습니다\" 경고가 뜨는 경우",
