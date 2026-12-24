@@ -238,8 +238,6 @@ window.APPS = [
   {
     id: "lds",
     icon: "assets/lds/icon.png",
-    iconFree: true,
-    iconScale: 0.85,
     name: "LJH's Design Stuff",
     tagline: "골라 쓰는 화면 효과와 디자인 모음",
     description:
