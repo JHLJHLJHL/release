@@ -236,6 +236,27 @@ window.APPS = [
     requires: ["최신 브라우저, 설치 · 로그인 없음", "Windows Chrome · Edge 밖에서는 받는 파일이 파일당 500MB까지"],
   },
   {
+    id: "lds",
+    icon: "assets/lds/icon.png",
+    iconFree: true,
+    iconScale: 0.85,
+    name: "LJH's Design Stuff",
+    tagline: "골라 쓰는 화면 효과와 디자인 모음",
+    description:
+      "글자 · 마우스 · 스크롤 효과, 버튼 · 팝업 · 캐러셀 같은 구성 요소, 한글 글꼴 · 색 조합 · 용어 사전을 한곳에 모았습니다.<br>마음에 드는 효과를 눈으로 고르고 프롬프트를 복사해 쓰세요.",
+    audience: "all",
+    platform: "Web",
+    kind: "link",
+    noShots: true,
+    url: "https://jhljhljhl.github.io/LDS/",
+    features: [
+      ["움직임", "글자 · 마우스 · 스크롤 · 배경 · 카드 효과와 로딩 화면을 바로 움직여 봅니다."],
+      ["구성 요소", "버튼 · 입력칸, 팝업 · 메뉴, 캐러셀, 그래프, 상태 화면, 로그인 화면을 모았습니다."],
+      ["프롬프트 복사", "효과마다 있는 Copy prompt 버튼으로 AI에게 건넬 설명을 복사합니다."],
+    ],
+    requires: ["최신 브라우저"],
+  },
+  {
     id: "bbb",
     icon: "assets/bbb/icon.png",
     name: "BBB",
